@@ -1,0 +1,57 @@
+{
+  "action_space_type": "discrete",
+  "description": "Discrete steering-angle and speed combinations used by the DeepRacer PPO agent",
+  "num_actions": 10,
+  "actions": [
+    {
+      "index": 0,
+      "steering_angle_deg": -30.0,
+      "speed_mps": 1.0
+    },
+    {
+      "index": 1,
+      "steering_angle_deg": -30.0,
+      "speed_mps": 1.0
+    },
+    {
+      "index": 2,
+      "steering_angle_deg": -15.0,
+      "speed_mps": 2.5
+    },
+    {
+      "index": 3,
+      "steering_angle_deg": -15.0,
+      "speed_mps": 2.5
+    },
+    {
+      "index": 4,
+      "steering_angle_deg": 0.0,
+      "speed_mps": 3.0
+    },
+    {
+      "index": 5,
+      "steering_angle_deg": 0.0,
+      "speed_mps": 3.0
+    },
+    {
+      "index": 6,
+      "steering_angle_deg": 15.0,
+      "speed_mps": 2.5
+    },
+    {
+      "index": 7,
+      "steering_angle_deg": 15.0,
+      "speed_mps": 2.5
+    },
+    {
+      "index": 8,
+      "steering_angle_deg": 30.0,
+      "speed_mps": 1.0
+    },
+    {
+      "index": 9,
+      "steering_angle_deg": 30.0,
+      "speed_mps": 1.0
+    }
+  ]
+}
